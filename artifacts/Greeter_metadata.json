@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getName",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_name",
+						"type": "string"
+					}
+				],
+				"name": "setName",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"NameStorage.sol": "Greeter"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"NameStorage.sol": {
+			"keccak256": "0x2cac60b2a56aaa57a70b1eabbbd5e91babeda8116c7d1de285735f8b74bb9429",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://fa850ad4992d7e58770f02cb0b87662c3703738a75126552c86a778fe935675c",
+				"dweb:/ipfs/QmehUX9bCucaNDvsrrmhwqHX5nE3JpFhkrGAKvej4NMTpM"
+			]
+		}
+	},
+	"version": 1
+}
